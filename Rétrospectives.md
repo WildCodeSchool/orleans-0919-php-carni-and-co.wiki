@@ -24,3 +24,4 @@ lorem ipsum
 * Mieux découper les US
 * Plus se baser sur l'onglet projet 
 * Mieux communiquer
+* Camarades, serrons-nous les coudes!
