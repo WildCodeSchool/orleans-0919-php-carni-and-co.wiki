@@ -15,9 +15,12 @@ lorem ipsum
 ## Points forts
 * Meilleure communication dans l'équipe par rapport à la semaine dernière
 ## Points faibles
+* US pas assez découpées
+* Petit manque encore de communication au sein de l'équipe
+* Onglet Projet pas assez utilisé
+
+## Axe d'amélioration
+* Faire plus de Dev To Master
 * Mieux découper les US
 * Plus se baser sur l'onglet projet 
 * Mieux communiquer
-* Faire plus de Dev To Master
-## Axe d'amélioration
-lorem ipsum
